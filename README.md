@@ -251,8 +251,9 @@ Artificial Intelligence | Machine Learning | Python | Data Science
 
 ---
 
-\<p align="center">
-&#x20; \<b>Built with Python, Machine Learning & Streamlit 💚\</b>
-&#x20; \<br>
-&#x20; Turning customer data into actionable insights.
-\</p>
+<p align="center">
+  **Built with Python, Machine Learning & Streamlit 💚**
+
+  <br>
+  Turning customer data into actionable insights.
+</p>
