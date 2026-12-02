@@ -4,7 +4,14 @@
 
 An end-to-end Machine Learning project that predicts whether a telecom customer is likely to leave the company using customer demographics, subscribed services, contract details, and billing information.
 
-\<p align="center">   \<a href="[https://g2b4whbytljfctjh3smak4.streamlit.app/](https://g2b4whbytljfctjh3smak4.streamlit.app/)">     \<img src="[https://img.shields.io/badge/🚀\_Live_Demo-Try_the_App-16A085?style=for-the-badge](https://img.shields.io/badge/🚀_Live_Demo-Try_the_App-16A085?style=for-the-badge)" alt="Live Demo">   \</a>   \<a href="[https://github.com/JomanaSobhy-Hub/-Telco-Customer-Churn-Prediction](https://github.com/JomanaSobhy-Hub/-Telco-Customer-Churn-Prediction)">     \<img src="[https://img.shields.io/badge/GitHub-Repository-17324D?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Repository-17324D?style=for-the-badge\&logo=github)" alt="GitHub Repository">   \</a> \</p>
+<p align="center">
+  <a href="https://g2b4whbytljfctjh3smak4.streamlit.app/">
+    <img src="https://img.shields.io/badge/Live_Demo-Try_the_App-16A085?style=for-the-badge" alt="Live Demo">
+  </a>
+  <a href="https://github.com/JomanaSobhy-Hub/-Telco-Customer-Churn-Prediction">
+    <img src="https://img.shields.io/badge/GitHub-Repository-17324D?style=for-the-badge&logo=github" alt="GitHub Repository">
+  </a>
+</p>
 
 ---
 
@@ -12,7 +19,7 @@ An end-to-end Machine Learning project that predicts whether a telecom customer 
 
 **Try the application here:**
 
-👉 [https://g2b4whbytljfctjh3smak4.streamlit.app/](https://g2b4whbytljfctjh3smak4.streamlit.app/)
+👉 [https://3eaxak5qvgp4aahrqv84dt.streamlit.app/)
 
 Explore the interactive application, enter customer information, and get an instant churn prediction with the estimated probability and recommended retention actions.
 
